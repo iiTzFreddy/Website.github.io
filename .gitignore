@@ -1,0 +1,10 @@
+# Course assignment source documents — kept local, not published.
+# The finished content from these already lives in the website itself.
+*.docx
+*.pptx
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

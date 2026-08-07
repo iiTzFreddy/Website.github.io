@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skills — Frederich Rives</title>
+    <meta
+      name="description"
+      content="Skills Frederich Rives developed during a software engineering internship at Silversea Media in Singapore, with evidence from real shipped work."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">UF</span>
+          <span>Freddy Rives</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="singapore.html">UF in Singapore</a>
+          <a href="internship.html">My Internship</a>
+          <a href="skills.html" class="active">Skills</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-head">
+      <div class="container">
+        <p class="page-head__eyebrow">Skills</p>
+        <h1>What I can do, and how I know</h1>
+        <p class="page-head__lede">
+          Four skills I used and built during my internship at Silversea Media
+          and in my own projects. Both of the things I worked on this summer are
+          live, so instead of just describing them I can show you.
+        </p>
+      </div>
+    </div>
+
+    <main id="main" class="section">
+      <div class="container--narrow">
+        <!-- ===================== THE TWO ARTIFACTS ===================== -->
+        <section class="reveal">
+          <h2>The work behind these skills</h2>
+          <p>
+            Almost everything below comes out of the two projects I worked on at
+            Silversea Media, so it makes more sense if I show those first. Both
+            are live and you can click into either one.
+          </p>
+
+          <figure style="margin: var(--sp-4) 0 0">
+            <a
+              href="https://aichat.silversea-media.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/spatiox-chatbot.jpg"
+                alt="The SpatioX AI chatbot interface, showing a greeting message and suggested questions like Is camera UI8 connected, What devices are in Block 55, What does fault code E07 mean, and How do I commission a HVAC unit"
+                width="1512"
+                height="400"
+                style="
+                  border-radius: var(--radius);
+                  box-shadow: var(--shadow-sm);
+                  border: 1px solid var(--line);
+                "
+              />
+            </a>
+            <figcaption
+              style="
+                font-size: 0.8rem;
+                color: var(--ink-muted);
+                margin-top: 0.5rem;
+              "
+            >
+              The chatbot I built for Silversea's building management product.
+              The suggested questions show the two halves of what I worked on.
+              "Is camera UI8 connected?" and "What devices are in Block 55?" go
+              through the MCP tools to live building data. "What does fault code
+              E07 mean?" and "How do I commission a HVAC unit?" come out of the
+              retrieval pipeline over the technical manuals.
+            </figcaption>
+          </figure>
+
+          <p style="margin-top: var(--sp-3)">
+            The interface is plain on purpose. That project was about the
+            backend, since it's going into a product that has its own frontend.
+          </p>
+
+          <figure style="margin: var(--sp-5) 0 0">
+            <a
+              href="https://spatiox.silversea-media.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/spatiox-website.jpg"
+                alt="The SpatioX website homepage, showing the product logo, the tagline Your Facilities Re-imagined in Real Time, an Explore the future button, and an illustration of a building surrounded by data dashboards"
+                width="1484"
+                height="793"
+                style="
+                  border-radius: var(--radius);
+                  box-shadow: var(--shadow-sm);
+                  border: 1px solid var(--line);
+                "
+              />
+            </a>
+            <figcaption
+              style="
+                font-size: 0.8rem;
+                color: var(--ink-muted);
+                margin-top: 0.5rem;
+              "
+            >
+              The SpatioX homepage, live. I designed this in Figma from the
+              first wireframes through to the finished handoff.
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- ===================== SKILL 1 ===================== -->
+        <section class="skill reveal" style="margin-top: var(--sp-5)">
+          <div class="skill__head">
+            <span class="skill__num" aria-hidden="true">1</span>
+            <h3>Backend AI development in Python</h3>
+            <span class="badge badge--technical">Technical</span>
+          </div>
+
+          <p>
+            This is what I spent most of my summer doing. The basic idea is that
+            a language model doesn't know anything about a specific system on
+            its own. My job was to connect it to real data so its answers are
+            actually right instead of just sounding right. On the chatbot I
+            built the MCP tools the model calls to get the correct information
+            out of a live database.
+          </p>
+          <p>
+            I had barely done any of this before. I'd used LLM APIs, but never
+            for something that had to answer from a live knowledge base, and
+            never in Python at this size. I mostly learned it by researching. I
+            read a lot of documentation, tried things, and broke things until
+            the pieces started fitting together.
+          </p>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <p>
+              <span class="evidence__label">What I did:</span> I built the MCP
+              tools for Silversea's building management chatbot, a FastMCP tool
+              server, and a Starlette and Uvicorn backend, all running on Linux.
+              I connected it to a live Avigilon VMS API. I also built a
+              LlamaIndex and ChromaDB retrieval pipeline over the company's
+              technical manuals so it could answer troubleshooting questions too.
+            </p>
+            <ul>
+              <li>
+                <a
+                  href="https://aichat.silversea-media.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >The chatbot is live here</a
+                >, running on the backend I built. The screenshot above shows
+                the kinds of questions it handles.
+              </li>
+              <li>
+                The closest I'd gotten before this was the Flask backend I wrote
+                for GameLens at GatorHack 2025, which handled image uploads and
+                sent results back to the frontend. This was a big step up from
+                that.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== SKILL 2 ===================== -->
+        <section class="skill reveal">
+          <div class="skill__head">
+            <span class="skill__num" aria-hidden="true">2</span>
+            <h3>Web and interface design in Figma</h3>
+            <span class="badge badge--technical">Technical</span>
+          </div>
+
+          <p>
+            I can take a product from nothing to a finished website design that
+            engineers can actually build. That means researching the product and
+            who it's for, laying out the page structure, building a visual
+            system of colours, type and reusable components, prototyping the
+            screens, and getting the handoff ready.
+          </p>
+          <p>
+            This was the half of my internship I didn't want. I had barely
+            touched Figma, and web design is the kind of work I usually try to
+            avoid. What changed my mind was figuring out that design isn't just
+            about making something look nice. It has to turn into a working
+            product, which made it feel like an actual problem to solve instead
+            of a matter of taste. I went through a lot of competitor sites and
+            design patterns to get there. The layout also had to stay clean and
+            responsive on every screen size while still being realistic for the
+            engineers to build.
+          </p>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <p>
+              <span class="evidence__label">What I did:</span> I ran the Figma
+              design process for the SpatioX website from start to finish, then
+              worked with the developers during the build so the finished site
+              stayed close to the design.
+            </p>
+            <ul>
+              <li>
+                <a
+                  href="https://spatiox.silversea-media.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >The SpatioX site is live here</a
+                >, and the screenshot above is the homepage I designed.
+              </li>
+              <li>
+                I also got to see how a design gets handed off and then
+                interpreted by a completely different team, which I had never
+                watched happen before.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== SKILL 3 ===================== -->
+        <section class="skill reveal">
+          <div class="skill__head">
+            <span class="skill__num" aria-hidden="true">3</span>
+            <h3>Research and figuring things out on my own</h3>
+            <span class="badge badge--soft">Transferable skill</span>
+          </div>
+
+          <p>
+            Both of my projects used tools I had little or no experience with,
+            so a lot of my summer was just figuring out how something I'd never
+            seen before works. I've gotten a lot better at reading
+            documentation, finding the part that actually matters, testing one
+            small piece on its own, and building up from there. Mostly I stopped
+            waiting around for someone to explain things to me.
+          </p>
+          <p>
+            Linux was the clearest example. One week I was told my code had to
+            run on it instead of Windows. I had never used Linux, and the only
+            computer I had ran Windows, so I had to work out how to get a
+            program running on an operating system I couldn't even develop on
+            directly. It took a lot of research and trial and error, but I got
+            it working in the end.
+          </p>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <p>
+              <span class="evidence__label">Where I used it:</span> Every part
+              of the chatbot stack was new to me. MCP, FastMCP, Starlette,
+              Uvicorn, LlamaIndex, ChromaDB and Linux were all things I picked
+              up during the internship, and I used all of them in work that
+              actually shipped.
+            </p>
+            <ul>
+              <li>
+                The SpatioX site needed a different kind of research, but it was
+                still research. I went through competitor sites and design
+                patterns to work out what a good product page even needs to do.
+              </li>
+              <li>
+                I do the same thing outside of work. GameLens meant learning the
+                Google Gemini and NBA APIs over a hackathon weekend, and
+                RewardPilot AI meant teaching myself Swift, SwiftUI, the MVVM
+                pattern and a Codemagic CI/CD pipeline from scratch.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== SKILL 4 — TRANSFERABLE ===================== -->
+        <section class="skill reveal">
+          <div class="skill__head">
+            <span class="skill__num" aria-hidden="true">4</span>
+            <h3>Communication and teamwork</h3>
+            <span class="badge badge--soft">Transferable skill</span>
+          </div>
+
+          <p>
+            This is the one I improved the most, and it's the one you don't get
+            from a classroom. It's knowing who to ask when you're stuck, asking
+            in a way that doesn't waste someone's time, and being able to
+            explain why you did something instead of just handing over the
+            result.
+          </p>
+          <p>
+            On the chatbot I ended up with a routine for getting unstuck.
+            Whenever I needed help or a resource, I'd ask my team first. If we
+            couldn't figure it out together, or the fix needed resources we
+            didn't have, then I'd go to my boss and ask professionally. That
+            sounds obvious written down. But knowing the difference between a
+            question for your team and a question for your manager is something
+            I only learned by doing it.
+          </p>
+          <p>
+            The website project pushed me a different way. Whenever I hit a
+            design decision I wasn't sure about, I'd bring my supervisor two or
+            three options and talk through the reasoning for each one instead of
+            just going with whatever they liked. That made me actually explain
+            my thinking. The design also went through a bunch of rounds of
+            revisions, so I had to get used to treating feedback as information
+            instead of criticism.
+          </p>
+          <p>
+            Honestly, a lot of this came from the people around me. My coworkers
+            at Silversea were always open to helping when we had questions, and
+            they'd regularly take time out of their own day to go through my
+            drafts and explain why they were suggesting something. Singapore
+            workplace culture puts a lot of value on mentorship and on giving
+            feedback while something is still in progress, not just judging it
+            at the end. Being on the receiving end of that is what taught me how
+            to do it myself.
+          </p>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <p>
+              <span class="evidence__label">A moment that stuck with me:</span>
+              My laptop was too weak to run the AI model the company wanted me
+              to use. The fix was one conversation, but I had to build up the
+              confidence to ask my boss if I could work on one of their more
+              powerful computers. As an intern at a new company in a new
+              country, that felt harder than any debugging I did all summer. It
+              also cost me time I wouldn't lose now.
+            </p>
+            <ul>
+              <li>
+                At the end of my internship I presented the chatbot's
+                architecture, how the RAG pipeline works, and why MCP made the
+                assistant easier to add onto. Some of the people listening
+                hadn't worked on the project at all, so I had to explain it
+                without leaning on anything they already knew.
+              </li>
+              <li>
+                Back at UF I'm the Research Coordinator for the AI² Center
+                Student Club, where I run AI literacy sessions teaching members
+                to use AI tools in their own work. Spending a summer as the
+                person who didn't understand something has made me a lot more
+                patient at that.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== CLOSING ===================== -->
+        <section class="section--tight reveal">
+          <h2>Where I'm taking these next</h2>
+          <p>
+            The backend work is what I want to keep building on. I want to end
+            up as a backend engineer, so the Python and API side of this summer
+            is the part I care most about going deeper on. Databases, cloud
+            infrastructure and system design are all still ahead of me. I didn't
+            expect to care about the design skills at all, but being able to
+            build something and explain why it looks the way it does has turned
+            out to be more useful than I thought. Communication is the one I'll
+            keep working on no matter what I end up doing.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="resume.html">See my full resume</a>
+            <a
+              class="btn btn--ghost"
+              href="https://www.linkedin.com/in/freddy-rives/"
+              target="_blank"
+              rel="noopener"
+              >Connect on LinkedIn</a
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <h4>Get in touch</h4>
+            <p>
+              I'm always happy to talk about studying abroad, working in
+              Singapore, or building things with AI. Feel free to reach out.
+            </p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:freddyrives001@gmail.com"
+                  >freddyrives001@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/freddy-rives/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/iiTzFreddy"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a href="files/FrederichRives_Resume.pdf" download
+                  >Resume (PDF)</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resume.html">Resume</a></li>
+              <li><a href="singapore.html">UF in Singapore</a></li>
+              <li><a href="internship.html">My Internship</a></li>
+              <li><a href="skills.html">Skills</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; <span data-year>2026</span> Frederich Rives</span>
+          <span>University of Florida · UF in Singapore</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resume — Frederich Rives</title>
+    <meta
+      name="description"
+      content="Resume of Frederich Rives: computer science student at the University of Florida, software engineering intern at Silversea Media Singapore."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">UF</span>
+          <span>Freddy Rives</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="resume.html" class="active">Resume</a>
+          <a href="singapore.html">UF in Singapore</a>
+          <a href="internship.html">My Internship</a>
+          <a href="skills.html">Skills</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-head">
+      <div class="container">
+        <p class="page-head__eyebrow">Resume</p>
+        <h1>Frederich Rives</h1>
+        <p class="page-head__lede">
+          Naples, FL ·
+          <a href="mailto:freddyrives001@gmail.com">freddyrives001@gmail.com</a>
+          ·
+          <a
+            href="https://www.linkedin.com/in/freddy-rives/"
+            target="_blank"
+            rel="noopener"
+            >linkedin.com/in/freddy-rives</a
+          >
+          ·
+          <a
+            href="https://github.com/iiTzFreddy"
+            target="_blank"
+            rel="noopener"
+            >github.com/iiTzFreddy</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <main id="main" class="section">
+      <div class="container--narrow">
+        <!-- ===================== TOP STRIP ===================== -->
+        <div class="resume__top">
+          <div class="resume__portrait">
+            <img
+              src="images/profile.jpg"
+              alt="Frederich Rives, wearing a navy suit and tie"
+              width="1086"
+              height="1448"
+            />
+          </div>
+          <div class="resume__top-text">
+            <p>
+              Computer science student at the University of Florida (GPA
+              3.92/4.0) focused on AI engineering — building LLM-powered
+              applications, agentic tool-calling systems, and the backends that
+              serve them. Summer 2026 software engineering intern at Silversea
+              Media in Singapore.
+            </p>
+            <div class="btn-row" style="margin-top: 0">
+              <a
+                class="btn btn--primary"
+                href="files/FrederichRives_Resume.pdf"
+                download
+                >Download PDF</a
+              >
+              <a class="btn btn--ghost" href="#" data-print>Print this page</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===================== EDUCATION ===================== -->
+        <section class="resume-block reveal" style="margin-top: var(--sp-5)">
+          <h2>Education</h2>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">University of Florida</p>
+              <span class="entry__date">Aug 2025 – May 2029</span>
+            </div>
+            <p class="entry__org">
+              Bachelor of Science in Computer Science · Gainesville, FL
+            </p>
+            <ul>
+              <li>GPA: 3.92 / 4.0</li>
+              <li>
+                Relevant coursework: Programming Fundamentals (Python),
+                Programming Fundamentals II (C++), Application of Discrete
+                Structures, AI Fundamentals
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">UF in Singapore — Study Abroad</p>
+              <span class="entry__date">Summer 2026</span>
+            </div>
+            <p class="entry__org">
+              University of Florida International Center · Singapore
+            </p>
+            <ul>
+              <li>
+                Summer program combining coursework with a full-time software
+                engineering internship at Silversea Media.
+              </li>
+              <!-- Optional: add a line here with the courses you took and the
+                   credits you earned on the program. -->
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== EXPERIENCE ===================== -->
+        <section class="resume-block reveal">
+          <h2>Experience</h2>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">Software Engineering Intern</p>
+              <span class="entry__date">Jun 2026 – Aug 2026</span>
+            </div>
+            <p class="entry__org">Silversea Media · Singapore</p>
+            <ul>
+              <li>
+                Developed an AI-powered chatbot for a digital twin platform,
+                using a Qwen LLM and custom MCP tools to enable natural language
+                querying of live facility, asset, and event data through a
+                multi-step agentic tool-calling loop.
+              </li>
+              <li>
+                Built and deployed a FastMCP tool server and Starlette/Uvicorn
+                backend on Linux, integrating a live Avigilon VMS API and a
+                LlamaIndex/ChromaDB RAG pipeline over technical manuals to power
+                real-time data queries and procedural troubleshooting support.
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">Research Coordinator</p>
+              <span class="entry__date">Nov 2025 – Present</span>
+            </div>
+            <p class="entry__org">
+              AI² Center Student Club · Gainesville, FL
+            </p>
+            <ul>
+              <li>
+                Reinforced a scalable React-based web portal for AI Club
+                registration and event management, using JavaScript and modern
+                CSS.
+              </li>
+              <li>
+                Led AI literacy initiatives, training members on integrating AI
+                tools into professional workflows to maximize productivity.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== PROJECTS ===================== -->
+        <section class="resume-block reveal">
+          <h2>Projects</h2>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">RewardPilot AI</p>
+              <span class="entry__date">Jun 2026</span>
+            </div>
+            <p class="entry__org">Swift, SwiftUI, MVVM, Codemagic CI/CD</p>
+            <ul>
+              <li>
+                Built a native iOS app that helps users maximize credit card
+                rewards by recommending the optimal card for each spending
+                category, such as dining, groceries, and travel.
+              </li>
+              <li>
+                Engineered a recommendation engine in Swift that scores and
+                ranks a user's cards by category reward multiplier, plus a
+                side-by-side comparison view highlighting the stronger card
+                across annual fees, multipliers, and transfer partners.
+              </li>
+              <li>
+                Architected the app with the MVVM pattern and an analytics
+                tracking layer, and configured a Codemagic CI/CD pipeline to
+                automate builds and TestFlight deployment.
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">GameLens</p>
+              <span class="entry__date">Nov 2025</span>
+            </div>
+            <p class="entry__org">
+              Python, JavaScript, HTML, CSS · GatorHack 2025
+            </p>
+            <ul>
+              <li>
+                Built an automatic caption generator that helps sports
+                photographers create and share engaging social media posts from
+                a single uploaded image.
+              </li>
+              <li>
+                Implemented a Flask backend that saves uploaded images, routes
+                them for processing, and returns results with dynamic loading
+                and error handling on the frontend.
+              </li>
+              <li>
+                Integrated Google Gemini for player recognition and the NBA API
+                for real-time statistics, combining recent game and career
+                averages into a concise, Instagram-style caption.
+              </li>
+            </ul>
+          </div>
+
+          <div class="entry">
+            <div class="entry__head">
+              <p class="entry__title">Tic-Tac-Toe</p>
+              <span class="entry__date">Apr 2025</span>
+            </div>
+            <p class="entry__org">C++, Tkinter</p>
+            <ul>
+              <li>
+                Developed a functional Tic-Tac-Toe game with an interactive
+                graphical interface.
+              </li>
+              <li>
+                Designed and implemented the game's GUI using the Tkinter
+                library for intuitive user interaction.
+              </li>
+              <li>
+                Enabled users to play against the computer with built-in game
+                logic, or against another person locally on the same device.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ===================== SKILLS ===================== -->
+        <section class="resume-block reveal">
+          <h2>Technical Skills</h2>
+          <div class="skill-cats">
+            <div class="skill-cat">
+              <span class="skill-cat__label">Languages</span>
+              <span class="skill-cat__items"
+                >Python, C, C++, Swift, JavaScript, HTML, CSS</span
+              >
+            </div>
+            <div class="skill-cat">
+              <span class="skill-cat__label">Developer tools</span>
+              <span class="skill-cat__items"
+                >Ollama, Git, VS Code, Visual Studio, PyCharm, CLion, Xcode,
+                Linux</span
+              >
+            </div>
+            <div class="skill-cat">
+              <span class="skill-cat__label">Technologies &amp; frameworks</span>
+              <span class="skill-cat__items"
+                >GitHub, React, Node.js, Qt, Flask, FastAPI, Starlette, Uvicorn,
+                Tkinter, SwiftUI, MVVM, CI/CD, MCP, LLM APIs, LlamaIndex,
+                ChromaDB</span
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <h4>Get in touch</h4>
+            <p>
+              I'm always happy to talk about studying abroad, working in
+              Singapore, or building things with AI. Feel free to reach out.
+            </p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:freddyrives001@gmail.com"
+                  >freddyrives001@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/freddy-rives/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/iiTzFreddy"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a href="files/FrederichRives_Resume.pdf" download
+                  >Resume (PDF)</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resume.html">Resume</a></li>
+              <li><a href="singapore.html">UF in Singapore</a></li>
+              <li><a href="internship.html">My Internship</a></li>
+              <li><a href="skills.html">Skills</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; <span data-year>2026</span> Frederich Rives</span>
+          <span>University of Florida · UF in Singapore</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

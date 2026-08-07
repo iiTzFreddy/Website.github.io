@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Internship — Frederich Rives</title>
+    <meta
+      name="description"
+      content="Software engineering internship at Silversea Media in Singapore: an MCP and RAG powered AI chatbot, the SpatioX website, and what I learned."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">UF</span>
+          <span>Freddy Rives</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="singapore.html">UF in Singapore</a>
+          <a href="internship.html" class="active">My Internship</a>
+          <a href="skills.html">Skills</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-head">
+      <div class="container">
+        <p class="page-head__eyebrow">Internship</p>
+        <h1>Software Engineering Intern at Silversea Media</h1>
+        <p class="page-head__lede">
+          June – August 2026 · Singapore — two projects on the Media &amp;
+          Digital Innovation team: an AI assistant built on MCP tool-use and
+          retrieval-augmented generation, and the SpatioX product website.
+        </p>
+      </div>
+    </div>
+
+    <main id="main" class="section">
+      <div class="container">
+        <figure class="hero-image-wrap">
+          <img
+            class="hero-image hero-image--tall"
+            src="images/internship-team.jpg"
+            alt="The Silversea Media team gathered together in the office in front of the company sign, many giving a thumbs up"
+            width="1707"
+            height="1280"
+            style="object-position: center 68%"
+          />
+          <figcaption>
+            The Silversea Media team in the Singapore office.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container--narrow">
+        <!-- ===================== THE COMPANY ===================== -->
+        <section class="reveal">
+          <h2>The company</h2>
+          <p>
+            Silversea Media is a Singapore-headquartered company that describes
+            itself as a Human-Centric Spatial AI business — in practice, it
+            builds technology that ties digital experiences to real physical
+            spaces. Its work spans digital twins, XR (AR, VR and mixed reality),
+            AI-driven virtual environments, and 3D spatial content, and it has
+            delivered projects for clients in property, retail and commerce,
+            events and exhibitions, heritage and tourism, and education. The
+            company was founded in 2017 and has grown well beyond Singapore,
+            with teams on the ground in Malaysia, Indonesia and Vietnam and
+            several hundred customers to date.
+          </p>
+          <p>
+            I worked on the Media &amp; Digital Innovation team, which was in
+            the middle of developing a new product called SpatioX. That shaped
+            everything about my summer: because the product was still being
+            built, both of the things I was assigned were pieces the product
+            genuinely needed rather than side projects. One was a feature that
+            is a key component of the application itself; the other was the
+            website customers would use to understand the product and get in
+            touch.
+          </p>
+          <p>
+            The platform side of the work centred on digital twin technology —
+            software models of real physical spaces connected to live data
+            coming off the building itself, including facility, asset, and event
+            data and a live feed from an Avigilon video management system.
+            The "human-centric" part of how the company describes itself turned
+            out to matter for the work I did. A digital twin is only useful if
+            somebody can actually get an answer out of it, which is precisely
+            the problem my chatbot was meant to solve — and it's the same
+            instinct behind putting real effort into the SpatioX website rather
+            than treating it as an afterthought.
+            <!-- Optional but worth adding: a couple of sentences on what the
+                 working culture was actually like day to day, and how it
+                 compared to what you expected before you arrived. -->
+          </p>
+
+          <ul class="tags" style="margin-top: var(--sp-3)">
+            <li>Digital twin technology</li>
+            <li>Spatial AI</li>
+            <li>SpatioX</li>
+            <li>Media &amp; Digital Innovation team</li>
+            <li>Singapore</li>
+          </ul>
+        </section>
+
+        <!-- ===================== ROLE OVERVIEW ===================== -->
+        <section class="section--tight reveal">
+          <h2>My role and responsibilities</h2>
+          <p>
+            I was given two tasks for the summer, and they pulled in opposite
+            directions. The first was an AI chatbot built on techniques I had
+            never used before. The second was building the product's website —
+            web development, which, honestly, is the kind of work I usually try
+            to avoid. Between them they covered most of what I did from June to
+            August, and running two parallel projects meant constantly deciding
+            which one needed me more that day.
+          </p>
+
+          <h3>Core responsibilities</h3>
+          <ul>
+            <li>
+              Designed and built an AI assistant grounded in real, current data
+              using retrieval-augmented generation.
+            </li>
+            <li>
+              Wrote custom MCP tools so the assistant could call live systems
+              and data sources through one standard interface.
+            </li>
+            <li>
+              Built and deployed the tool server and backend on Linux,
+              integrating a live Avigilon VMS API.
+            </li>
+            <li>
+              Designed the SpatioX website end to end in Figma, from wireframes
+              through high-fidelity UI and a clickable prototype.
+            </li>
+            <li>
+              Prepared a developer-ready handoff and worked with developers
+              through the build.
+            </li>
+            <li>Wrote and debugged the code for both projects in Python and HTML.</li>
+          </ul>
+        </section>
+
+        <!-- ===================== PROJECT 1 ===================== -->
+        <section class="section--tight reveal">
+          <h2>Project 1 — the AI chatbot</h2>
+          <p>
+            The problem was that useful information sat across large, constantly
+            changing sources, and getting an answer meant knowing exactly where
+            to look. A general-purpose chat tool couldn't solve it either: it
+            wouldn't have up-to-date context, and it couldn't take real actions
+            on connected systems. The goal was an assistant whose answers were
+            traceable to actual source content, that could reach live data when
+            it needed to, and that the team could keep extending after I left.
+          </p>
+
+          <h3>How the retrieval pipeline works</h3>
+          <ol class="steps">
+            <li>
+              <span
+                ><strong>Ingest</strong> Source documents and knowledge are
+                collected and prepared.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Chunk and embed</strong> Content is split into passages
+                and converted into vector embeddings.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Retrieve</strong> At query time the most relevant
+                passages are pulled back by similarity.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Generate</strong> The model answers using that
+                retrieved context, grounding its response.</span
+              >
+            </li>
+          </ol>
+          <p style="margin-top: var(--sp-3)">
+            The reason this matters is that grounding an answer in retrieved
+            evidence cuts down on hallucination and keeps responses current
+            without retraining the model — you update the knowledge, not the
+            weights.
+          </p>
+
+          <h3>Extending it with MCP tools</h3>
+          <p>
+            The Model Context Protocol gave the chatbot one standard way to call
+            external tools instead of a one-off integration for every system. I
+            built tools for looking up structured internal data, pulling live
+            schedule details, reaching third-party APIs, and triggering actions
+            beyond simple question-and-answer. Keeping it modular meant new
+            tools could be added later without touching the assistant's core
+            logic, and every tool call stayed scoped.
+          </p>
+
+          <h3>What went wrong, and what I did about it</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Challenge</th>
+                  <th scope="col">What I did</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Responses weren't grounded in real data</td>
+                  <td>
+                    Added RAG retrieval so answers came from current source
+                    content
+                  </td>
+                </tr>
+                <tr>
+                  <td>Connecting to several external systems</td>
+                  <td>Standardized every integration through MCP tool calls</td>
+                </tr>
+                <tr>
+                  <td>Balancing response speed against accuracy</td>
+                  <td>
+                    Tuned retrieval scope and prompt design for relevant,
+                    concise context
+                  </td>
+                </tr>
+                <tr>
+                  <td>Keeping it maintainable as it grew</td>
+                  <td>
+                    Modular tool and knowledge-source architecture so it could
+                    be extended
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ===================== PROJECT 2 ===================== -->
+        <section class="section--tight reveal">
+          <h2>Project 2 — the SpatioX website</h2>
+          <p>
+            SpatioX needed a site that presented the product clearly to
+            visitors, looked polished, worked on any screen size, and could be
+            handed to engineering cleanly. I designed it in Figma from the
+            ground up and then worked through the build.
+          </p>
+
+          <ol class="steps">
+            <li>
+              <span
+                ><strong>Research</strong> Explored the product, its audience,
+                and competitor sites for direction.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Wireframe</strong> Mapped page structure and content
+                hierarchy at low fidelity.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>UI design</strong> Built a visual system — colours,
+                type, components — reflecting the SpatioX brand.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Prototype</strong> Linked the screens into a clickable
+                prototype for review.</span
+              >
+            </li>
+            <li>
+              <span
+                ><strong>Handoff</strong> Delivered specs and assets, then
+                worked with developers through the build.</span
+              >
+            </li>
+          </ol>
+
+          <p style="margin-top: var(--sp-3)">
+            The pieces that mattered most were a homepage that got the value
+            proposition across at a glance, product pages structured to explain
+            features in depth, layouts that adapted across desktop, tablet, and
+            mobile breakpoints, and a design system of reusable components so
+            the whole thing stayed consistent. Staying close to the developers
+            during handoff was what kept the finished build faithful to the
+            design while still being practical to implement.
+          </p>
+
+          <!-- Worth adding: a screenshot of the Figma file or the finished
+               SpatioX site would make this section much stronger. Save one as
+               images/spatiox-website.png, then drop it in here:
+               <figure>
+                 <img src="images/spatiox-website.png"
+                      alt="The SpatioX homepage design in Figma" />
+                 <figcaption>The SpatioX homepage, designed in Figma.</figcaption>
+               </figure> -->
+        </section>
+
+        <!-- ===================== ADJUSTING ===================== -->
+        <section class="section--tight reveal">
+          <h2>Adjusting to the work</h2>
+          <p>
+            Looking at the stages of cultural adjustment, I moved through them
+            fairly clearly over the summer.
+          </p>
+          <p>
+            When I first arrived in Singapore I was firmly in the
+            <strong>anticipation</strong> stage, and part of that was doubt — I
+            had thoughts that I was in way over my head travelling to the other
+            side of the world alone, and I had no idea what my role at the
+            internship would actually be. Then came
+            <strong>disillusionment</strong>, which arrived the moment I was
+            given that role. Of my two tasks, one involved AI techniques I had
+            no experience with, and the other was website development, which I
+            dread.
+          </p>
+          <p>
+            The stage that resonates most with me now is
+            <strong>confrontation</strong>, because it's where I actually faced
+            those challenges and learned from them. Two moments stand out.
+          </p>
+          <p>
+            One week I was told my code needed to run on Linux instead of
+            Windows. I had never used Linux before, and the complication was
+            that the only machine I had access to ran Windows — so I had to find
+            a way to make the program run on an operating system I couldn't
+            develop on directly. Through a lot of research and experimentation I
+            got it working, and the program ran perfectly on Linux.
+          </p>
+          <p>
+            The other challenge wasn't technical at all. My laptop was too weak
+            to run the AI model the company wanted me to use, and the fix
+            required me to build up the confidence to ask my boss whether I
+            could work on one of their more powerful computers. That sounds
+            small written down, but as an intern, asking for something felt
+            harder than solving the technical problem. Both of these — and
+            others like them — are where the confidence came from.
+          </p>
+          <p>
+            I think I'm close to the <strong>competence</strong> stage now, and
+            I'll be there once I finish the final version of the task I've been
+            assigned.
+            <!-- Once the project is finished, consider updating this line to
+                 say what "finished" actually ended up looking like. -->
+          </p>
+        </section>
+
+        <!-- ===================== GROWTH ===================== -->
+        <section class="section--tight reveal">
+          <h2>What I improved, and what I still need to work on</h2>
+
+          <div class="grid grid--2">
+            <div class="card">
+              <h3>Improved</h3>
+              <ul style="margin-bottom: 0">
+                <li>
+                  Became a better software engineer by learning how AI can
+                  actually be implemented and used inside an application, rather
+                  than as a demo.
+                </li>
+                <li>
+                  Got stronger at programming and debugging, writing and fixing
+                  code in Python and HTML every day.
+                </li>
+                <li>
+                  Became a better problem solver — both tasks used features I
+                  had little or no experience with, so researching my way to a
+                  working answer became the job.
+                </li>
+                <li>
+                  Improved at communication and teamwork, since I was paired
+                  with others to complete my tasks.
+                </li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h3>Still working on</h3>
+              <ul style="margin-bottom: 0">
+                <li>
+                  <strong>Time management.</strong> I've been setting clear
+                  goals and milestones so I have a way to measure how much of a
+                  task I've actually completed — I write down my goals for the
+                  day and try to finish as many of those small pieces as I can
+                  within the work day.
+                </li>
+                <li>
+                  <strong>Limiting distractions in the office.</strong> Same
+                  system helps here: a written list makes it obvious when I've
+                  drifted off the task.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== CULTURE AT WORK ===================== -->
+        <section class="section--tight reveal">
+          <h2>A cultural difference at work</h2>
+          <p>
+            The clearest one was lunch. In the office everyone goes to lunch and
+            eats together. That is a real difference from the United States,
+            where people are usually scheduled for lunch at different times —
+            and even when everyone does share the same hour, they generally
+            don't eat at the same place or the same table. Eating together every
+            day turned lunch into part of how the team worked rather than a
+            break from it.
+            <!-- Optional: add what that changed for you — did eating together
+                 make it easier to ask questions, or to get to know people you
+                 didn't work with directly? -->
+          </p>
+        </section>
+
+        <!-- ===================== GOALS ===================== -->
+        <section class="section--tight">
+          <h2>The goals I set, and where they stand</h2>
+          <p class="page-head__lede" style="margin-bottom: var(--sp-4)">
+            Before I left for Singapore I wrote out four SMART goals. Two were
+            short-term ones for the internship itself and two were long-term
+            ones for my career. I finished both of the short-term ones. The
+            long-term ones are still going, but they were always going to take
+            longer than one summer.
+          </p>
+
+          <div class="goal reveal">
+            <p class="story__place">Goal 1 · Short-term</p>
+            <div class="goal__head">
+              <h3>Build and deploy a backend API for the chatbot</h3>
+              <span class="status status--met">Met</span>
+            </div>
+            <p class="goal__target">
+              <strong>Target:</strong> By the end of my internship at Silversea
+              Media, I will design, build, and deploy at least one backend API
+              that powers the company's AI chatbot integration, including
+              connecting it to a database and testing it with real user queries.
+            </p>
+            <p>
+              I built and deployed the backend that the chatbot runs on. That
+              included a FastMCP tool server and a Starlette and Uvicorn
+              backend, both running on Linux. I also wrote a set of custom MCP
+              tools so the chatbot could pull live facility, asset, and event
+              data instead of guessing at it, and I connected it to a live
+              Avigilon VMS API. The database part of this goal ended up being
+              the LlamaIndex and ChromaDB retrieval pipeline I built over the
+              company's technical manuals. For testing I did what I said I would
+              in the goal. I ran real questions through the chatbot and checked
+              whether the right data actually came back.
+            </p>
+          </div>
+
+          <div class="goal reveal">
+            <p class="story__place">Goal 2 · Short-term</p>
+            <div class="goal__head">
+              <h3>Learn a new backend technology and use it on a real task</h3>
+              <span class="status status--met">Met</span>
+            </div>
+            <p class="goal__target">
+              <strong>Target:</strong> Within the first six weeks of my
+              internship, I will learn and apply at least one new backend
+              technology, framework, or tool used at Silversea Media by using it
+              to complete a real task for the AI chatbot project.
+            </p>
+            <p>
+              I finished this one well inside six weeks. MCP was completely new
+              to me, and so were FastMCP, Starlette, Uvicorn, LlamaIndex, and
+              ChromaDB. Linux was the biggest one. I had never used it before,
+              and partway through the summer I was told my code had to run on it
+              anyway, with only a Windows machine to work from. I got it working
+              through documentation and a lot of trial and error.
+            </p>
+            <p>
+              When I wrote this goal I said I would know I had met it once I
+              could explain the tool to someone else. I did that at the end of
+              my internship. I presented the chatbot's architecture, how the RAG
+              pipeline works, and why MCP made the assistant easier to add onto
+              than a bunch of one-off integrations would have been.
+            </p>
+          </div>
+
+          <div class="goal reveal">
+            <p class="story__place">Goal 3 · Long-term</p>
+            <div class="goal__head">
+              <h3>Land a backend internship or entry-level role</h3>
+              <span class="status status--ongoing">In progress</span>
+            </div>
+            <p class="goal__target">
+              <strong>Target:</strong> Within 12 months of completing my
+              internship at Silversea Media, I will secure a backend software
+              development internship or entry-level role by applying my API
+              development and AI chatbot integration experience in my job
+              search.
+            </p>
+            <p>
+              This one is still open. The 12 month clock started when I left
+              Singapore in August 2026, so I have until August 2027. The
+              internship gave me the part this goal depends on. I have real API
+              and AI integration work I can point to on an application now
+              instead of just coursework and personal projects. I'm still adding
+              to my GitHub portfolio, and the rest of this is applying to
+              backend roles over the next year.
+            </p>
+          </div>
+
+          <div class="goal reveal">
+            <p class="story__place">Goal 4 · Long-term</p>
+            <div class="goal__head">
+              <h3>Build toward mid-level backend engineering</h3>
+              <span class="status status--ongoing">In progress</span>
+            </div>
+            <p class="goal__target">
+              <strong>Target:</strong> Within three years, I will deepen my
+              backend engineering expertise to a level where I can be considered
+              for a mid-level backend or platform engineering role, by
+              completing relevant coursework or certifications (in databases,
+              cloud infrastructure, or system design) and building at least
+              three substantial backend projects for my portfolio.
+            </p>
+            <p>
+              This is the longest one. Three years puts it around when I
+              graduate in 2029, so it's early. The backend work I did at
+              Silversea counts as one of the three substantial projects I said I
+              would build, and the Flask backend I wrote for GameLens came
+              before that. Most of what's left is the coursework and
+              certifications. I still need databases, cloud infrastructure, and
+              system design. System design is the one I know the least about
+              right now.
+            </p>
+          </div>
+
+          <h3 style="margin-top: var(--sp-5)">The thread running through them</h3>
+          <p>
+            Looking at all four together, they aren't really four separate
+            plans. The two short-term goals were about turning the internship
+            into somewhere I could actually build something instead of just
+            reading about it. The two long-term ones take that and stretch it
+            out over the next few years, first into a backend job and then into
+            getting genuinely good at it. All of them point the same direction.
+            I'm going from a general computer science degree, to a specific
+            industry experience in backend and AI work, to becoming a backend
+            engineer. They look technical written down, but this summer is when
+            backend development stopped being something I was studying and
+            became the thing I actually want to do.
+          </p>
+        </section>
+
+        <!-- ===================== TAKEAWAYS ===================== -->
+        <section class="section--tight reveal">
+          <h2>Key takeaways</h2>
+
+          <div class="grid grid--3">
+            <div class="card">
+              <h3>Grounded AI is trustworthy AI</h3>
+              <p>
+                Retrieval and tool-use turn a general model into a dependable
+                assistant that reflects real, current information.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Good design bridges to good engineering</h3>
+              <p>
+                A well-structured Figma file makes development faster and the
+                final build far more faithful to the intent.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Shipping end to end builds confidence</h3>
+              <p>
+                Owning both projects from idea to delivery was the most valuable
+                part of the internship.
+              </p>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn btn--primary" href="skills.html"
+              >See the skills I built →</a
+            >
+            <a class="btn btn--ghost" href="singapore.html"
+              >Read about the semester</a
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <h4>Get in touch</h4>
+            <p>
+              I'm always happy to talk about studying abroad, working in
+              Singapore, or building things with AI. Feel free to reach out.
+            </p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:freddyrives001@gmail.com"
+                  >freddyrives001@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/freddy-rives/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/iiTzFreddy"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a href="files/FrederichRives_Resume.pdf" download
+                  >Resume (PDF)</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resume.html">Resume</a></li>
+              <li><a href="singapore.html">UF in Singapore</a></li>
+              <li><a href="internship.html">My Internship</a></li>
+              <li><a href="skills.html">Skills</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; <span data-year>2026</span> Frederich Rives</span>
+          <span>University of Florida · UF in Singapore</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

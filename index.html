@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Frederich Rives — ePortfolio</title>
+    <meta
+      name="description"
+      content="ePortfolio of Frederich Rives, computer science student at the University of Florida and UF in Singapore study abroad participant."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true">UF</span>
+          <span>Freddy Rives</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="index.html" class="active">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="singapore.html">UF in Singapore</a>
+          <a href="internship.html">My Internship</a>
+          <a href="skills.html">Skills</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===================== HERO ===================== -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div>
+            <p class="hero__eyebrow">University of Florida · UF in Singapore</p>
+            <h1>Hi, I'm Freddy.</h1>
+            <p class="hero__lede">
+              I'm a computer science student at the University of Florida who
+              builds AI-powered software — from agentic chatbots that query live
+              building data to iOS apps that do your math for you. I spent
+              Summer 2026 as a software engineering intern at Silversea Media in
+              Singapore.
+            </p>
+            <div class="btn-row">
+              <a
+                class="btn btn--primary"
+                href="https://www.linkedin.com/in/freddy-rives/"
+                target="_blank"
+                rel="noopener"
+                >View my LinkedIn</a
+              >
+              <a class="btn btn--ghost" href="resume.html">See my resume</a>
+            </div>
+          </div>
+
+          <div class="photo-frame">
+            <img
+              src="images/profile.jpg"
+              alt="Frederich Rives, wearing a navy suit and tie"
+              width="1086"
+              height="1448"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== AT A GLANCE ===================== -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="grid grid--2">
+            <div>
+              <h2>At a glance</h2>
+              <ul class="facts">
+                <li>
+                  <span class="facts__label">Major</span>
+                  <span>B.S. Computer Science</span>
+                </li>
+                <li>
+                  <span class="facts__label">School</span>
+                  <span>University of Florida</span>
+                </li>
+                <li>
+                  <span class="facts__label">Graduation</span>
+                  <span>May 2029</span>
+                </li>
+                <li>
+                  <span class="facts__label">Hometown</span>
+                  <span>Naples, Florida</span>
+                </li>
+                <li>
+                  <span class="facts__label">Focus</span>
+                  <span>AI engineering — LLM applications and backends</span>
+                </li>
+                <li>
+                  <span class="facts__label">Study abroad</span>
+                  <span
+                    >Summer 2026 — Software Engineering Intern at Silversea
+                    Media, Singapore</span
+                  >
+                </li>
+              </ul>
+              <div class="btn-row">
+                <a
+                  class="btn btn--accent"
+                  href="https://www.linkedin.com/in/freddy-rives/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+                <a
+                  class="btn btn--ghost"
+                  href="https://github.com/iiTzFreddy"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+                <a
+                  class="btn btn--ghost"
+                  href="mailto:freddyrives001@gmail.com"
+                  >Email me</a
+                >
+              </div>
+            </div>
+
+            <div class="reveal">
+              <h2>About me</h2>
+              <p>
+                I'm studying computer science at the University of Florida, where
+                I've kept a 3.92 GPA while working through the programming and
+                discrete math sequence and, more recently, AI Fundamentals. What
+                pulled me toward this major is the same thing that keeps me in
+                it: I like problems where the hard part isn't writing the code,
+                it's figuring out what the system should actually do.
+              </p>
+              <p>
+                Outside of class I'm the Research Coordinator for the AI² Center
+                Student Club, where I've worked on a React web portal for club
+                registration and events and led AI literacy sessions teaching
+                members how to fold AI tools into their own workflows. I build a
+                lot on my own time too — an iOS app called RewardPilot AI that
+                recommends the best credit card for each purchase, and GameLens,
+                a hackathon project that writes social captions for sports
+                photos using Google Gemini and the NBA API.
+                
+              </p>
+              <p>
+                Professionally, I'm aiming at AI engineering: building the
+                systems that put large language models to real work rather than
+                just demoing them. My internship in Singapore was the first time
+                I did that at production scale, and it confirmed the direction
+                for me.
+          
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EXPLORE CARDS ===================== -->
+      <section class="section">
+        <div class="container">
+          <h2>Explore this portfolio</h2>
+          <p class="page-head__lede" style="margin-bottom: var(--sp-4)">
+            Three pages covering my semester abroad, the work I did there, and
+            the skills I took away from it.
+          </p>
+
+          <div class="grid grid--3 reveal">
+            <a class="card card--link" href="singapore.html">
+              <h3>UF in Singapore</h3>
+              <p>
+                My study abroad experience — cultural storytelling, what
+                surprised me, and what I'd tell the next cohort.
+              </p>
+              <p class="card__arrow">Read more →</p>
+            </a>
+
+            <a class="card card--link" href="internship.html">
+              <h3>My Internship</h3>
+              <p>
+                Silversea Media, the digital twin chatbot I built, and how the
+                goals I set at the start actually turned out.
+              </p>
+              <p class="card__arrow">Read more →</p>
+            </a>
+
+            <a class="card card--link" href="skills.html">
+              <h3>Skills</h3>
+              <p>
+                Four skills I built abroad, each with concrete evidence from my
+                internship and my own projects.
+              </p>
+              <p class="card__arrow">Read more →</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <h4>Get in touch</h4>
+            <p>
+              I'm always happy to talk about studying abroad, working in
+              Singapore, or building things with AI. Feel free to reach out.
+            </p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li>
+                <a href="mailto:freddyrives001@gmail.com"
+                  >freddyrives001@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/freddy-rives/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/iiTzFreddy"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a href="files/FrederichRives_Resume.pdf" download
+                  >Resume (PDF)</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resume.html">Resume</a></li>
+              <li><a href="singapore.html">UF in Singapore</a></li>
+              <li><a href="internship.html">My Internship</a></li>
+              <li><a href="skills.html">Skills</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>&copy; <span data-year>2026</span> Frederich Rives</span>
+          <span>University of Florida · UF in Singapore</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
